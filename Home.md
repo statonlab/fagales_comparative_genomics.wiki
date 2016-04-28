@@ -23,4 +23,6 @@ Symap was previously installed on the staton server. It can be run by navigating
 symap
 ````
 
+(I could not get it to run by specifying full path from a different location; when I tried it couldn't find needed java library files).
+
 I set up new projects under the heading "Draft Genome" for oak, chestnut and walnut. I also loaded a new peach genome with the version 298 explicitly stated in the name. I ran each draft genome against the peach with 10 CPUs and default settings.
