@@ -18,10 +18,7 @@ Downloaded scaffolds and annotation from TreeGenes
 
 ###Running Symap 
 Symap was previously installed on the staton server. It can be run by navigating the software install directory 
-````
-/lustre/projects/staton/software/symap-4.2/
-````
-and running the executable
+`/lustre/projects/staton/software/symap-4.2/` and running the executable
 ````
 symap
 ````
