@@ -23,3 +23,5 @@ and running the executable
 ````
 symap
 ````
+
+I set up new projects under the heading Draft Genome for oak, chestnut and walnut. I also loaded a new peach genome with the version 298 explicitly stated in the name
