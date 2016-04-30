@@ -36,8 +36,13 @@ I set up new projects under the heading "Draft Genome" for oak, chestnut and wal
 None of our genomes are available, including peach v2.0, so we need to add them. [Instructions are provided by COGEpedia.](https://genomevolution.org/wiki/index.php/How_to_load_genomes_into_CoGe)
 
 Chestnut v2.1 = Genome ID 28982
+Peach v2.1 = Genome ID 28983
 
 ##### Run SynMap
-Based on previous experiments by Thomas Lane, we will be using these parameters altered from default:
+Parameters:
+* Select peach as the first organism, use CDS
+* Select draft genome as second organism (walnut, oak, chestnut), use genomic
+* Merge Syntenic Blocks = Quota Align
+* Algorithm = Quota Align
 * Maximum distance between two matches (higher numbers increase sensitivity) - Default is 20, we will use 50
 * Minimum number of aligned pairs (higher numbers increase stringency) - Default is 5, we will use 3 
