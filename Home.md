@@ -8,6 +8,11 @@ Downloaded v1.1 scaffolds and annotation from hardwoodgenomics.org
 #####oak  
 Downloaded scaffolds from EMBL
 
+Aside: to download fasta data from accessions for oak scaffolds from EMBL:
+````
+wget "http://www.ebi.ac.uk/ena/data/view/LN776247-LN794156&display=fasta&download=txt"
+````
+
 #####peach  
 Downloaded scaffolds (v2.0, 298) and annotation (v2.1, 298) from phytozome
 
