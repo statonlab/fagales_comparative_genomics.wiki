@@ -32,8 +32,8 @@ symap
 
 I set up new projects under the heading "Draft Genome" for oak, chestnut and walnut. I also loaded a new peach genome with the version 298 explicitly stated in the name. I ran each draft genome against the peach with 10 CPUs and default settings.
 
-
-###Running SynMap
+SynMap
+=====
 
 [SynMap is provided as a tool by COGE](https://www.genomevolution.org/CoGe/SynMap.pl)
 
@@ -51,3 +51,10 @@ Parameters:
 * Algorithm = Quota Align
 * Maximum distance between two matches (higher numbers increase sensitivity) - Default is 20, we will use 50
 * Minimum number of aligned pairs (higher numbers increase stringency) - Default is 5, we will use 3 
+
+##### Analysis of SynMap results
+###### DAGChainer output
+Number of syntenic blocks identified may be counted with grep
+````
+grep -c '^#' DAGChainer_Output
+````
