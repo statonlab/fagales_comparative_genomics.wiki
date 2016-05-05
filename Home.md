@@ -58,3 +58,4 @@ Number of syntenic blocks identified may be counted with grep
 ````
 grep -c '^#' DAGChainer_Output
 ````
+Synmap produces a lot of files, and for the syntenic regions, I am focusing on the output file linked as "Merged DAGChainer output"
